@@ -1,0 +1,6 @@
+numeros = list(range(1, 21))
+
+print("Números pares del 1 al 20:")
+for numero in numeros:
+    if numero % 2 == 0:
+        print(numero)
